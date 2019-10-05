@@ -19,7 +19,12 @@ class IssueContainer extends React.Component {
     this.setState(current => {
       return { ...current, loading: true,offset: 0,showingIssues:[] };
     });
-    let issues = await getIssues(this.props.project);
+    let issues;
+    try {
+    issues=  await getIssues(this.props.project)
+    }catch (err){
+      console.log(err)
+    }
     let {offset,showingIssues}= this.state;
     while(offset<10 && offset<issues.length){
       showingIssues.push(issues[offset]);

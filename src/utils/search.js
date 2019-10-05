@@ -38,7 +38,7 @@ function search(q) {
     } else {
       return transform(data);
     }
-  });
+  }).catch(err=>err)
 }
 
 function getSearchParams(searchParams) {
