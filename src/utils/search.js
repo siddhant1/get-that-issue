@@ -34,11 +34,16 @@ function search(q) {
         .issues(getSearchParams({ q: q, page: randomPage }))
         .then(({ data }) => {
           return transform(data);
-        });
+        }).catch(err=> {
+          throw Error(err)
+        }
+        )
     } else {
       return transform(data);
     }
-  }).catch(err=>err)
+  }).catch(err=>{
+    throw Error(err)
+  })
 }
 
 function getSearchParams(searchParams) {
