@@ -132,6 +132,11 @@ const projects = [
     search: "I'm Feeling Lucky",
     name: "I'm Feeling Lucky 🎲",
     q: 'is:issue is:open label:"good first issue"'
+  },
+  {
+    search:"Javascript",
+    name:"Beginner",
+    q:'label:"first timers"'
   }
 ];
 export default projects;
