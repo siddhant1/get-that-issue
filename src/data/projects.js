@@ -124,6 +124,11 @@ const projects = [
       'repo:wemake-services/wemake-python-styleguide is:issue is:open label:"level starter"'
   },
   {
+    search: "prism",
+    name: "Prism (accessibility and localization)",
+    q: 'repo:ThamaraiselvanS2005/prism is:issue is:open label:"good first issue" no:assignee'
+  },
+  {
     search: "hacktoberfest",
     name: "Hacktoberfest",
     q: 'is:issue is:open label:"hacktoberfest"'
